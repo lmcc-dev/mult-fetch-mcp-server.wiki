@@ -4,5 +4,5 @@ Welcome to the architecture documentation of the fetch-mcp project. Here we prov
 
 ## Module Relationship Diagram
 
-- [Fetchers Module Relationship Diagram](_fetchers_en)
-- [Fetchers 模块调用关系图](_fetchers_en)
+- [Fetchers Module Relationship Diagram](_fetcher_en)
+- [Fetchers 模块调用关系图](_fetcher_zh)
